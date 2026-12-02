@@ -1,15 +1,13 @@
 <h1 align="left">👋 I'm Zheng Xiang (ZX) Wong</h1>
-<h3 align="left">Driven by a curiosity to challenge conventions and apply innovative thinking.</h3>
+<h3 align="left">Driven with a passion to solve business needs, ZX is a full stack engineer (4 years) building end-to-end products - transforming complex business operations into scalable software & systems.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=wongoose&label=Profile%20views&color=0e75b6&style=flat" alt="wongoose" /> </p>
 
-- 👨‍💻 All of my projects are available at [website](https://wongzxofficial.wixsite.com/portfolio/)
-
-- 💬 Ask me about **Flutter, Firebase, Organizational Leadership, Systems & Processes**
+- 👨‍💻 All of my projects are available at [website](https://wongzx.vercel.app/)
 
 - 📫 How to reach me **wongzx.official@gmail.com**
 
-- 📄 Know about my experiences [resume](https://3e6bfbba-9a47-40ea-8ba7-7f3f1d9f8108.filesusr.com/ugd/3e388c_63bee1e8f7d94fffba1e7945efab1c9c.pdf)
+- 📄 Know about my experiences [resume](https://www.pdfhost.net/download?file=ee04cdeedde236a40eb95dfe736cd55d)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
